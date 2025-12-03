@@ -1417,10 +1417,10 @@
               </div>
               <div class="checkLabel-box">
                 <div class="checkLabel">
-                  <label class="cr_label"><input type="checkbox" value="" /><span class="indicator"></span><span>只找可報名</span></label>
+                  <label class="cr_label"><input type="checkbox" class="only-apply" value="" /><span class="indicator"></span><span>只找可報名</span></label>
                 </div>
                 <div class="checkLabel">
-                  <label class="cr_label"><input type="checkbox" value="" /><span class="indicator"></span><span>只找已成團</span></label>
+                  <label class="cr_label"><input type="checkbox" class="only-group" value="" /><span class="indicator"></span><span>只找已成團</span></label>
                 </div>
               </div>
               <span class="searchBox-btn btn-xl-h">
@@ -4057,8 +4057,13 @@
       <script src="./js/index_2022.js"></script>
 
       <script type="text/javascript" src="./js/main-1.js"></script>
-      <!-- <script src="./css/slick/slick-a11y.js"></script> -->
       <script src="./css/slick/slick.js"></script>
+      <!-- 勾選可報名 -->
+      <script>
+        $(function () {
+          $(".only-apply").prop("checked", true);
+        });
+      </script>
     </form>
   </body>
 </html>
