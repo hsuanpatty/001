@@ -1,4 +1,4 @@
-﻿@charset "UTF-8";
+@charset "UTF-8";
 
 /* CSS Document */
 
@@ -278,6 +278,7 @@ ul.search-title li a:hover {
 @media (max-width: 1400px) {
     #search-tool {
         margin: 0;
+        padding: 10px 15px;
     }
 }
 
@@ -394,9 +395,6 @@ img.searchBox-area-icon {
     }
 }
 
-.searchBox-btn:hover a {
-    color: #8c001a;
-}
 
 
 /*============== PopularCountry ==============*/
@@ -2864,10 +2862,47 @@ h3.main-title i {
     figure.Brand-box p {
         height: 35px;
     }
+
+    .searchBox-btn {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 40px;
+        padding: 10px 0;
+    }
+
+    .btn-sm-h {
+        display: none;
+    }
+
+    .searchBox-keyword {
+        display: flex;
+    } 
+
+    #search-tool input {
+        width: 100%;
+    }
+
+    .searchBox-keyword span {
+        white-space:nowrap;
+        padding-right: 3px;
+    }
+
+    .searchBox-keyword {
+        width: 98%;
+    }
 }
 
 @media (max-width: 490px) { 
     ul.Brand-tab {
         width: 430px
+    }
+}
+
+
+@media (min-width: 576px) {  
+    .btn-xl-h {
+        display: none;
     }
 }
