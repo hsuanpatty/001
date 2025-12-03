@@ -10,47 +10,49 @@
   --transition: all 0.3s ease;
 }
 
-.cr_rcln {
-    display: flex;
-    align-items: center;
-    padding: 5px;
+.checkLabel-box {
+    display: flex;               /* 水平排列所有選項 */
+    gap: 20px;                   /* 選項間距 */
+    justify-content: flex-start;  /* 左對齊 */
+    align-items: center;         /* 垂直置中 */
+    padding: 0;
 }
 
 .checkLabel {
-    padding-right: 10px;
+    display: flex;               /* 讓 label 內元素水平排列 */
+    align-items: center;         /* checkbox + 文字垂直置中 */
+    gap: 5px;                    /* checkbox 與文字間距 */
 }
 
-.checkLabel-box {
-  display: flex;
-  padding-top: 5px;
+.cr_label {
+    display: flex;
+    align-items: center;
+    gap: 5px;                    /* checkbox、indicator、文字間距 */
+
+    padding-top: 10px;
 }
 
 .checkLabel-box span {
   letter-spacing: 0.1rem;
   cursor: pointer;
-  font-family: Segoe UI, Roboto, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji, MicrosoftJhengHeiBoldFix, 微軟正黑體, Microsoft JhengHei;
-
-}
-
-input[type=checkbox] {
-  margin: 10px 0 10px;
-  padding: 10px 10px 10px 0;
+  font-family: Segoe UI, Roboto, Helvetica Neue, Arial, 微軟正黑體, Microsoft JhengHei;
+  line-height: 1;
 }
 
 #search-tool .checkLabel input[type="checkbox"] {
-    appearance: none; /* 重新指定 */
+    appearance: none;
     width: 20px;
     height: 20px;
     border: 1px solid var(--border);
     border-radius: 6px;
-    margin-right: 10px;
+    margin: 0;
+    padding: 0;
     position: relative;
     cursor: pointer;
     vertical-align: middle;
     transition: var(--transition);
 }
 
-/* 勾勾 */
 #search-tool .checkLabel input[type="checkbox"]:checked {
     border-color: var(--bs-search-red);
     background-color: var(--bs-search-red);
@@ -66,4 +68,20 @@ input[type=checkbox] {
     transform: translate(-50%, -50%);
     font-weight: 400;
     font-family: 'FontAwesome';
+}
+
+
+.cr_label {
+    display: flex;
+    align-items: center;
+    gap: 5px;                    /* checkbox、indicator、文字間距 */
+
+    padding-top: 10px;
+}
+
+@media (max-width: 575.98px) { 
+    .cr_label {
+        padding: 10px 0;
+    }
+
 }
