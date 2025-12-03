@@ -1,0 +1,69 @@
+:root {
+  --accent: #e74c3c;
+  --primary-color: #FD632F;
+  --secondary-color: #FF8B66;
+  --bs-search-red:#ce2222;
+  --bs-search-red2: rgb(140, 0, 26);
+  --background: #ffffff;
+  --border: #dfe6e9;
+  --shadow: 0 0 20px 0 rgba(0, 0, 0, 0.16);
+  --transition: all 0.3s ease;
+}
+
+.cr_rcln {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+
+.checkLabel {
+    padding-right: 10px;
+}
+
+.checkLabel-box {
+  display: flex;
+  padding-top: 5px;
+}
+
+.checkLabel-box span {
+  letter-spacing: 0.1rem;
+  cursor: pointer;
+  font-family: Segoe UI, Roboto, Helvetica Neue, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji, MicrosoftJhengHeiBoldFix, 微軟正黑體, Microsoft JhengHei;
+
+}
+
+input[type=checkbox] {
+  margin: 10px 0 10px;
+  padding: 10px 10px 10px 0;
+}
+
+#search-tool .checkLabel input[type="checkbox"] {
+    appearance: none; /* 重新指定 */
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-right: 10px;
+    position: relative;
+    cursor: pointer;
+    vertical-align: middle;
+    transition: var(--transition);
+}
+
+/* 勾勾 */
+#search-tool .checkLabel input[type="checkbox"]:checked {
+    border-color: var(--bs-search-red);
+    background-color: var(--bs-search-red);
+}
+
+#search-tool .checkLabel input[type="checkbox"]:checked::after {
+    content: "\f00c";
+    position: absolute;
+    color: white;
+    font-size: 14px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 400;
+    font-family: 'FontAwesome';
+}
